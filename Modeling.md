@@ -32,8 +32,6 @@ Once these tools are active, a form appears on the right side bar, where inputs 
 
 Support can be added by using one of `fixed`, `hinge`, `roller`, `internal_hinge`, `node`, or `custom` tools. Shortcuts for these tools are `f`, `h`, `r`, `i`, `n`, `c` respectively.
 
-> **Load cannot be added if there is no segment in the structure**
-
 ![support tools](assets/support_tools.png)  
 _Image: Tools to add support in the toolbar_
 
@@ -82,7 +80,7 @@ Alternatively, Members View allows more flexible editing of members. In this vie
 ![editing layout](assets/two_hz_layout.png)  
 _Image: Two-Horizontal Layout with flexible editing and deleting_
 
-> To see a member's properties, click on its name to expand the list. The segment properties except coordinates and names can be edited on the members view itself.
+> To see a member's properties, click on its name to expand the list. The segment properties except coordinates, type and name can be edited on the members view itself.
 
 ![editing segment properties](assets/segment_edit.png)  
 _Image: Segment properties can be edited on the Members View itself_
