@@ -1,15 +1,20 @@
 ## Getting Started <!-- omit in toc -->
 
+> It is advised to follow tutorials in the order shown in `Pages` on the top-right if you are just starting out.
+
 - [Interface](#interface)
 - [View](#view)
 - [Layout](#layout)
 - [Keyboard Shortcuts](#keyboard-shortcuts)
+- [Sign Convention](#sign-convention)
 
 ### Interface
 
-![interface][interface]
+Please memorize (or keep a reference of) this image as these terms are frequently used throughout tutorials.
 
-[interface]: ./assets/interface.png
+![interface](./assets/interface.png)
+
+_Image: A screenshot of samrachana-web_
 
 The application interface can be divided into five regions:
 
@@ -66,7 +71,16 @@ Every tool in the toolbar can be quickly toggled by keyboard shortcuts. They are
 | `v`   | UVL            | Add a uniformly varying load to a segment                                                                                                                                     |
 | `w`   | Parabolic      | Add a quadratic distributed $\left(w=kx^2\right)$ load to a segment                                                                                                           |
 | `z`   | Cubic          | Add a cubic distributed $\left(w=kx^3\right)$ load to a segment                                                                                                               |
-| `t`   | Temperature    | Add a temperature variation (changed to appropriate loads) to a segment (Only peak and parent segment on the form on right side bar are used. Other parameters are redundant) |
 | `s`   | Misfit         | Add a misfit (changed to appropriate loads) to a segment (Only peak and parent segment on the form on right side bar are used. Other parameters are redundant)                |
+| `t`   | Temperature    | Add a temperature variation (changed to appropriate loads) to a segment (Only peak and parent segment on the form on right side bar are used. Other parameters are redundant) |
 | `,`   | Analyse        | Solve the structure (Just toggling the tool is not enough. Please press `Analyse Structure` button on the right side bar)                                                     |
 | `.`   | Diagrams       | Calculate Diagrams (Just toggling the tool is not enough. Please press `Calculate Diagrams` button on the right side bar)                                                     |
+
+### Sign Convention
+
+1. Positive X distances and Forces : Left to Right
+2. Positive Y distances and Forces : Down to Up
+3. Positive Angles and Moments : Anticlockwise
+4. Segment axial axis : Initial Coordinates to Final Coordinates
+5. Segment shear axis : Axial axis rotated by 90 degrees anticlockwise
+6. Segment angular axis : Anticlockwise positive
