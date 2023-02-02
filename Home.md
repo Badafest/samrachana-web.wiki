@@ -9,7 +9,7 @@
 
 ![interface][interface]
 
-[interface]: "./assets/interface.png"
+[interface]: ./assets/interface.png
 
 The application interface can be divided into five regions:
 
