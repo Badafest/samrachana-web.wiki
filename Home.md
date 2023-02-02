@@ -1,5 +1,3 @@
-## Getting Started <!-- omit in toc -->
-
 > It is advised to follow tutorials in the order shown in `Pages` on the top-right if you are just starting out.
 
 - [Interface](#interface)

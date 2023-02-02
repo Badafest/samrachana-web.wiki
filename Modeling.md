@@ -1,5 +1,3 @@
-## Modeling <!-- omit in toc -->
-
 Adding, Editing and Deleting segments, supports and loads are covered in this tutorial.
 
 > **Make sure you can see a number aligned left and a message reading `socket connected successfully` aligned center on the status bar.**
